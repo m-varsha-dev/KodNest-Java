@@ -16,5 +16,21 @@ public class scan1 {
         int c = sc.nextInt();
         System.out.println("Integer value is: " + c);
 
+        System.out.println("Enter the Float value: ");
+        Float d = sc.nextFloat();
+        System.out.println("Float value: " + d);
+
+        System.out.println("Enter the Double value: ");
+        double e = sc.nextDouble();
+        System.out.println("Double value: " + e);
+
+        System.out.println("Enter the Boolean value: ");
+        boolean f = sc.nextBoolean();
+        System.out.println("Boolean value: " + f);
+
+        System.out.println("Enter the String value: ");
+        String g = sc.next();
+        System.out.println("String value: " + g);
+
     }
 }
